@@ -1,0 +1,28 @@
+# Resume Placeholder
+
+This is a placeholder for the resume PDF file. In a real implementation, you would replace this with an actual PDF file.
+
+## Ashwini Chavan - Full Stack Developer
+
+### Contact Information
+- Email: ashwini.chavan@example.com
+- Location: Nashik, Maharashtra
+- LinkedIn: https://linkedin.com/in/ashwini-chavan
+- GitHub: https://github.com/ashwini-chavan
+
+### Professional Summary
+MERN Stack Developer experienced in building scalable web applications with MongoDB, Express.js, React.js, and Node.js. Skilled in secure APIs, reusable UI components, Git workflows, and CI/CD pipelines.
+
+### Experience
+- **MERN Stack Developer** at BigHost India Pvt. Ltd. (Mar 2024 - Present)
+- **MERN Stack Intern** at BigHost India Pvt. Ltd. (Sep 2023 - Mar 2024)
+
+### Education
+- **MBA (Information Technology)** from Savitribai Phule Pune University (2023)
+
+### Skills
+- Frontend: React.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+- Backend: Node.js, Express.js, REST APIs, JWT
+- Database: MongoDB, MySQL, Redis
+- Tools: Git, AWS, Docker, Postman, cPanel, WordPress
+
